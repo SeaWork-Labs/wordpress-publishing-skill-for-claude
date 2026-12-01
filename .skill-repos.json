@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "通过REST API直接向WordPress网站发布内容，支持完整Gutenberg块编辑。创建并发布文章/页面，自动加载选择分类，生成SEO优化标签，发布前预览，生成表格、图片、列表及富文本Gutenberg块。适用于发布WordPress、写博客、更新文章或转换Markdown为Gutenberg块。"
+}
